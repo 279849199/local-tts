@@ -1,0 +1,24 @@
+# 构建产物
+build/
+dist/
+out/
+*.o
+*.a
+*.so
+*.so.*
+*.elf
+*.bin
+*.pkgtb
+
+# 模型与音频等大文件（不入库）
+models/**/*.onnx
+models/**/*.bin
+*.wav
+*.pcm
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
